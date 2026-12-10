@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M.P. PING</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=pwa-ai-6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#06161c">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="M.P.PING">
+</head>
+<body class="booting">
+<!-- Startup screen: shown instantly, removed by app.js once the DOM, data and page resources are ready -->
+<div id="splash" role="status" aria-live="polite">
+  <img class="sp-logo" src="assets/icons/logo.svg" alt="">
+  <div class="sp-name">M.P. <b>PING</b></div>
+  <div class="sp-bar"><i></i></div>
+</div>
+<div class="app">
+  <header>
+    <div class="brand"><img class="logo" src="assets/icons/logo.svg" alt=""><span>M.P. <b>PING</b></span></div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span><i></i></span><span><i></i></span><span><i></i></span></button>
+    <div class="menu" id="menu">
+      <button id="mInstall" hidden><img class="ic" src="assets/icons/export.svg" alt="">Install app</button>
+      <button id="mExport"><img class="ic" src="assets/icons/export.svg" alt="">Export clients &amp; payments</button>
+      <button id="mReport"><img class="ic" src="assets/icons/report.svg" alt="">Print / export report</button>
+      <button id="mOverdue"><img class="ic" src="assets/icons/overdue.svg" alt="">Overdue clients <span class="pill" id="odCount"></span></button>
+      <button id="mNotify" hidden><img class="ic" src="assets/icons/overdue.svg" alt=""><span class="reminder-label">Turn on reminders</span></button>
+      
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+  <nav aria-label="Main">
+    <button data-tab="home"><img class="off" src="assets/icons/home.svg" alt=""><img class="on" src="assets/icons/home-active.svg" alt="">Dashboard</button>
+    <button data-tab="clients"><img class="off" src="assets/icons/clients.svg" alt=""><img class="on" src="assets/icons/clients-active.svg" alt="">Clients</button>
+    <button data-tab="history"><img class="off" src="assets/icons/history.svg" alt=""><img class="on" src="assets/icons/history-active.svg" alt="">History</button>
+    <button data-tab="stats"><img class="off" src="assets/icons/stats.svg" alt=""><img class="on" src="assets/icons/stats-active.svg" alt="">Analytics</button>
+    <button data-tab="notes"><img class="off" src="assets/icons/notes.svg" alt=""><img class="on" src="assets/icons/notes-active.svg" alt="">Notes</button>
+    
+    <footer class="sidebar-footer">
+        <div class="version">v3.0.0</div>
+        <div class="copyright">© 2026 M.P. PING</div>
+    </footer>
+
+  </nav>
+</div>
+
+<button class="fab" id="fab" aria-label="Add client" hidden>+</button>
+<div class="toast" id="toast" role="status"></div>
+<dialog id="dlg"></dialog>
+<div id="report"></div>
+<script defer src="js/db.js"></script>
+<script defer src="js/notify.js?v=web-reminders-1"></script>
+<script defer src="js/ai-insights.js?v=pwa-ai-7"></script>
+<script defer src="js/app.js?v=pwa-ai-6"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "mp-ping-pwa-ai",
+  "version": "5.1.0",
+  "private": true,
+  "description": "MP-Ping web app with offline PWA and Gemini Collection Insights",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
